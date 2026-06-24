@@ -1,0 +1,61 @@
+﻿ <%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="E_Ticaret_Uygulaması.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <link href="Stil.css" rel="stylesheet" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="anabolum">
+            <div class="Ust">  
+                <table style="width: 100%;">
+                    <tr>
+                        <td>
+                            <img alt="" src="FB.png" width ="100px" height ="100px" /></td>
+                        <td colspan ="7"> </td>  
+
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/default.aspx">Anasayfa</asp:HyperLink> </td>
+                        <td>
+                            <asp:HyperLink ID="HyperLink2" runat="server" NavigateUrl="~/iletisim.aspx" >İletişim</asp:HyperLink> </td>
+                        <td>
+                            <asp:HyperLink ID="HyperLink3" runat="server" NavigateUrl="~/uyekayit.aspx" >Üye Kayıt</asp:HyperLink> </td>
+                        <td>
+                            <asp:HyperLink ID="HyperLink4" runat="server" NavigateUrl="~/uyegiris.aspx"  >Üye Giriş </asp:HyperLink> </td>
+                        <td>
+                            <asp:HyperLink ID="HyperLink5" runat="server" NavigateUrl ="~/satis.aspx"  >Satış</asp:HyperLink> </td>
+                        <td>
+                            <asp:HyperLink ID="HyperLink6" runat="server" NavigateUrl= >Ürün Detay</asp:HyperLink> </td>
+                        <td>
+                            <asp:HyperLink ID="HyperLink7" runat="server">HyperLink</asp:HyperLink> </td>
+                        <td>
+                            
+                    </tr>
+                </table>
+
+            </div>
+
+            <div clast="ortasol"></div>
+            <div class="ortasag">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+            <div class="alt"></div>
+       </div> 
+    </form>
+</body>
+</html>
